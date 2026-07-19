@@ -1,0 +1,6 @@
+BK001,Java Programming,James Gosling,Programming,Oracle Press,978-0134685991,49.99,5,5
+BK002,Clean Code,Robert Martin,Programming,Prentice Hall,978-0132350884,35.5,3,2
+BK003,Effective Java,Joshua Bloch,Programming,Addison-Wesley,978-0134685997,45.0,4,4
+BK004,Design Patterns,Erich Gamma,Programming,Addison-Wesley,978-0201633610,55.75,2,1
+BK005,Head First Java,Kathy Sierra,Programming,O'Reilly,978-0596009205,39.99,6,5
+BK0057,Our love,Nandini,love,Yeju,9032657165,1000.0,180,180
